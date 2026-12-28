@@ -367,7 +367,7 @@ export default function (pi: ExtensionAPI): void {
 			// createPreviewText) — mirroring Claude Code's create branch.
 			if (details?.diff) {
 				const summary = formatUpdateSummary(details, theme);
-				t.setText(theme.fg("muted", summary) + renderDiff(details.diff, theme));
+				t.setText(theme.fg("muted", summary) + "\n" + renderDiff(details.diff, theme));
 			} else if (details) {
 				t.setText(createPreviewText(details, theme));
 			} else {
